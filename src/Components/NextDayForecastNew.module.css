@@ -1,0 +1,31 @@
+.forecastItem {
+  font-size: 1rem;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  color: #F5F7FA;
+}
+
+.forecastItem p {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: baseline;
+}
+
+.spanColorPink {
+  color: var(--sky-accent, #ffffff);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.spanColorWhite {
+  color: #F5F7FA;
+  font-weight: 500;
+}
+
+.loading {
+  color: #F5F7FA;
+  margin: 0;
+}
+

@@ -1,0 +1,119 @@
+.headerContainer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 14px 22px;
+  max-width: 1200px;
+  margin: 0 auto 24px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  flex-wrap: wrap;
+}
+
+.nimbusLogo {
+  font-family: "Righteous", sans-serif;
+  font-size: 1.7rem;
+  color: #F5F7FA;
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+
+.searchBox {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 10px;
+  min-width: 240px;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  color: #F5F7FA;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.searchInput::placeholder {
+  color: rgba(245, 247, 250, 0.55);
+}
+
+.searchInput:focus {
+  border-color: var(--sky-accent, #ffffff);
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.searchButton {
+  padding: 10px 22px;
+  background: var(--sky-accent, #ffffff);
+  color: #0F2027;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+}
+
+.searchButton:hover {
+  opacity: 0.9;
+}
+
+.searchButton:active {
+  transform: scale(0.98);
+}
+
+.error {
+  width: 100%;
+  margin: 0;
+  color: #FFD0D0;
+  font-size: 0.9rem;
+}
+
+.weatherDataCarousel {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  margin-top: 8px;
+}
+
+.weather_slide {
+  display: inline-flex;
+  gap: 18px;
+  padding: 6px 0;
+  color: #F5F7FA;
+  white-space: nowrap;
+  animation: 30s slide infinite linear;
+}
+
+.weather_slide div {
+  display: inline-block;
+  margin-right: 12px;
+  opacity: 0.85;
+}
+
+.weather_slide strong {
+  color: var(--sky-accent, #ffffff);
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-102.5%);
+  }
+}
+
+.weatherDataCarousel:hover .weather_slide {
+  animation-play-state: paused;
+}

@@ -1,0 +1,259 @@
+.shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  color: #F5F7FA;
+}
+
+/* GREETING */
+.greeting {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.greetingTitle {
+  font-size: 2.6rem;
+  font-weight: 600;
+  margin: 12px 0 0;
+  letter-spacing: -0.01em;
+}
+
+.greetingName {
+  font-style: italic;
+  background: linear-gradient(90deg, #ffffff, var(--sky-accent, #ffffff));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.quote {
+  margin: 8px 0 0;
+  opacity: 0.78;
+  font-size: 1rem;
+  max-width: 60ch;
+}
+
+.clock {
+  font-size: 1.5rem;
+  letter-spacing: 0.05em;
+  opacity: 0.85;
+  font-variant-numeric: tabular-nums;
+}
+
+/* CARD GRID */
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  position: relative;
+  padding: 24px 26px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 260px;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cardLabel {
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.75;
+  color: var(--sky-accent, #ffffff);
+}
+
+.cardLocation {
+  font-size: 1.7rem;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.cardTemp {
+  display: flex;
+  align-items: flex-start;
+  line-height: 1;
+}
+
+.tempValue {
+  font-size: 5rem;
+  font-weight: 300;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.tempUnit {
+  font-size: 1.5rem;
+  margin-top: 12px;
+  margin-left: 4px;
+  opacity: 0.8;
+}
+
+.cardCondition {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.cardStats {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.cardStats > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.statLabel {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+.statValue {
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.cardError,
+.cardLoading {
+  margin-top: 18px;
+  opacity: 0.75;
+  font-size: 0.95rem;
+}
+
+.cardError {
+  color: #FFD0D0;
+}
+
+/* ACTIVITY */
+.activity {
+  padding: 16px 22px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.activityLabel {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--sky-accent, #ffffff);
+  opacity: 0.85;
+}
+
+.activity p {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.activityAt {
+  opacity: 0.6;
+}
+
+/* 24h FORECAST */
+.forecastStrip {
+  padding: 14px 22px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* 4-DAY FORECAST */
+.fourDay {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.toggle {
+  align-self: flex-start;
+  background: rgba(255, 255, 255, 0.1);
+  color: #F5F7FA;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  padding: 8px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.toggle:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.toggle:active {
+  transform: scale(0.98);
+}
+
+.fourDayBody {
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* FOOTER */
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+.logoutButton {
+  padding: 10px 20px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #F5F7FA;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s ease;
+}
+
+.logoutButton:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 800px) {
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+  .greetingTitle {
+    font-size: 2rem;
+  }
+  .tempValue {
+    font-size: 4rem;
+  }
+}

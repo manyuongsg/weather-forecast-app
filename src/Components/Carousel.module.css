@@ -1,0 +1,56 @@
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translate(-100%);
+  }
+}
+
+.logos {
+  width: 70%;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  margin: 30px auto 0 auto;
+}
+
+.logos:before,
+.logos:after {
+  position: absolute;
+  content: "";
+  top: 0;
+  width: 150px;
+  height: 100%;
+  z-index: 2;
+}
+
+.logos:before,
+.logos:after {
+  pointer-events: none;
+}
+
+.logos:before {
+  left: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0));
+}
+
+.logos:after {
+  right: 0;
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0));
+}
+
+.logos:hover .logo_slide {
+  animation-play-state: paused;
+}
+
+.logo_slide {
+  display: inline-block;
+  padding: 20px 0;
+  animation: 30s slide infinite linear;
+}
+
+.logo_slide img {
+  margin: 0 30px;
+  opacity: 0.8;
+}

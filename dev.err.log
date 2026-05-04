@@ -1,0 +1,47 @@
+Browserslist: caniuse-lite is outdated. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+(node:46968) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+(node:46968) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+[0;33mOne of your dependencies, babel-preset-react-app, is importing the
+"@babel/plugin-proposal-private-property-in-object" package without
+declaring it in its dependencies. This is currently working because
+"@babel/plugin-proposal-private-property-in-object" is already in your
+node_modules folder for unrelated reasons, but it [1mmay break at any time[0;33m.
+
+babel-preset-react-app is part of the create-react-app project, [1mwhich
+is not maintianed anymore[0;33m. It is thus unlikely that this bug will
+ever be fixed. Add "@babel/plugin-proposal-private-property-in-object" to
+your devDependencies to work around this error. This will make this message
+go away.[0m
+  
+[Browserslist] Could not parse D:\Personal_Projects\weather-forecast-app\weather-app\package.json. Ignoring it.
+[Browserslist] Could not parse D:\Personal_Projects\weather-forecast-app\weather-app\package.json. Ignoring it.
+D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\react-dev-utils\ModuleScopePlugin.js:32
+          request.descriptionFileRoot.indexOf('/node_modules/') !== -1 ||
+                                      ^
+
+TypeError: Cannot read properties of undefined (reading 'indexOf')
+    at D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\react-dev-utils\ModuleScopePlugin.js:32:39
+    at Hook.eval [as callAsync] (eval at create (D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\tapable\lib\HookCodeFactory.js:33:10), <anonymous>:52:1)
+    at Resolver.doResolve (D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\enhanced-resolve\lib\Resolver.js:715:16)
+    at D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\enhanced-resolve\lib\TryNextPlugin.js:32:14
+    at _next0 (eval at create (D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\tapable\lib\HookCodeFactory.js:33:10), <anonymous>:113:1)
+    at eval (eval at create (D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\tapable\lib\HookCodeFactory.js:33:10), <anonymous>:135:1)
+    at D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\enhanced-resolve\lib\ConditionalPlugin.js:40:47
+    at Hook.eval [as callAsync] (eval at create (D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\tapable\lib\HookCodeFactory.js:33:10), <anonymous>:127:1)
+    at Resolver.doResolve (D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\enhanced-resolve\lib\Resolver.js:715:16)
+    at D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\enhanced-resolve\lib\ConditionalPlugin.js:42:14
+    at Hook.eval [as callAsync] (eval at create (D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\tapable\lib\HookCodeFactory.js:33:10), <anonymous>:22:1)
+    at Resolver.doResolve (D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\enhanced-resolve\lib\Resolver.js:715:16)
+    at D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\enhanced-resolve\lib\NextPlugin.js:30:14
+    at _next0 (eval at create (D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\tapable\lib\HookCodeFactory.js:33:10), <anonymous>:8:1)
+    at eval (eval at create (D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\tapable\lib\HookCodeFactory.js:33:10), <anonymous>:30:1)
+    at D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\enhanced-resolve\lib\DescriptionFilePlugin.js:64:16
+    at D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\enhanced-resolve\lib\DescriptionFileUtils.js:152:14
+    at D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\enhanced-resolve\lib\forEachBail.js:39:13
+    at D:\Personal_Projects\weather-forecast-app\weather-app\node_modules\enhanced-resolve\lib\DescriptionFileUtils.js:76:16
+    at process.processTicksAndRejections (node:internal/process/task_queues:81:21)
+
+Node.js v20.18.1

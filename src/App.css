@@ -1,0 +1,54 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #0F2027;
+}
+
+.App {
+  min-height: 100vh;
+  padding: 24px;
+  color: #F5F7FA;
+  background: var(--sky-gradient, linear-gradient(180deg, #0F2027, #2C5364));
+  background-attachment: fixed;
+  transition: background 1.2s ease;
+}
+
+.App a {
+  color: inherit;
+}
+
+.App input,
+.App button {
+  font-family: inherit;
+}
+
+.App ::selection {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.skyChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #F5F7FA;
+}
+
+.skyChip::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--sky-accent, #FFFFFF);
+  box-shadow: 0 0 12px var(--sky-accent, #FFFFFF);
+}
